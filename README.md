@@ -33,3 +33,7 @@ Assumptions: 7-day lead time and about 95% service level.
 
 ## Tools
 Python, pandas, LightGBM, Matplotlib, Google Colab
+## How to run
+1. Download `train.csv` from the Kaggle Store Item Demand Forecasting Challenge.
+2. Open `demand_forecasting.ipynb` in Google Colab and upload `train.csv`.
+3. Choose Runtime, then Run all.
